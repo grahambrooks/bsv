@@ -1,12 +1,12 @@
 {
-    "version": "2026.11.3",
+    "version": "2026.12.3",
     "description": "Backstage Entity Visualizer - TUI for exploring catalog-info.yaml files",
     "homepage": "https://github.com/grahambrooks/bsv",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/grahambrooks/bsv/releases/download/v2026.11.3/bsv-v2026.11.3-x86_64-pc-windows-msvc.zip",
-            "hash": "e9546bb7e3cb421150cb045653e27a87a80f4d82792befd5bbbe71dfd4d4c2c8",
+            "url": "https://github.com/grahambrooks/bsv/releases/download/v2026.12.3/bsv-v2026.12.3-x86_64-pc-windows-msvc.zip",
+            "hash": "af376b7b20eab6250665333026e9b9c1469d6b4a4c8dd2303825f05a70997b2e",
             "bin": "bsv.exe"
         }
     },
